@@ -1,0 +1,5 @@
+{
+  "name": "estetik-pro-skill",
+  "owner": { "name": "Estetik Consult" },
+  "plugins": [ { "name": "estetik-pro", "source": "./", "description": "Apply for a free professional account on Estetik Consult through your AI assistant." } ]
+}

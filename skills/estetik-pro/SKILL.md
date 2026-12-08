@@ -49,6 +49,14 @@ you, with details they give you and confirm. It is free. Nothing else.
    for Nutrition, whether they hold a health-care licence.
    With sub-categories: one institution and one number per sub-category.
 
+   **The institution.** When `for.regulated` is true the profession is practised
+   under a state licence: the institution must be one of the boards in
+   `for.institutions`, word for word. When it is false and the body that
+   certified the person is not in the list (dance, boxing, pole and others have
+   no single body, and the list may show unrelated ones), send the name exactly
+   as the person gives it. The team checks it by hand. Never pick a listed body
+   that is not theirs.
+
 4. **Show the summary and ask for a yes.** Every field, as you will send it.
    Give them `terms_url` and `privacy_url` to read. Do not continue without a
    clear yes.
